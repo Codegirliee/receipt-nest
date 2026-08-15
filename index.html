@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReceiptNest 🧾</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <div class="badge">Codegirliee ✦</div>
+
+        <h1>ReceiptNest 🧾</h1>
+        <p class="description">A privacy-friendly mini receipt and expense organizer.</p>
+
+        
+<div class="card">
+    <input id="item" placeholder="Purchase">
+
+    <input id="amount" type="number" placeholder="Amount">
+
+    <button onclick="addReceipt()">Add expense</button>
+
+    <div class="result" id="result">Total: 0</div>
+</div>
+
+<script>
+let total = 0;
+
+function addReceipt() {
+    const amount = Number(document.getElementById("amount").value);
+    const item = document.getElementById("item").value;
+
+    if (!amount) return;
+
+    total += amount;
+
+    document.getElementById("result").innerHTML =
+        "🧾 " + item +
+        "<br>Total: <strong>" +
+        total.toFixed(2) +
+        "</strong>";
+}
+</script>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
